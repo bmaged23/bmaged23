@@ -44,24 +44,6 @@ Each one has tests, CI and a written evaluation with its raw results.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/bmaged23/MemTrellis"><img src="assets/projects/memtrellis.jpg" width="100%" alt="MemTrellis: how messages are written to memory and read back for an agent"></a>
-<h3><a href="https://github.com/bmaged23/MemTrellis">MemTrellis</a></h3>
-<p>A long- and short-term memory layer for AI agents: messages, facts, summaries and exact recall on an append-only, hash-chained ledger. Python library and Docker service (alpha).</p>
-<p>🔎 <b>92.1%</b> of LongMemEval-S questions find all their sessions in the top 5<br>📈 evidence selection <b>65.1% → 84.9%</b><br>✅ <b>39/44</b> answers correct from original messages<br>📏 own scorer, not an official benchmark score</p>
-<p><code>Python</code> <code>SQLite</code> <code>PostgreSQL</code> <code>BM25 + embeddings</code> <code>Docker</code></p>
-<p>🔗 <a href="https://github.com/bmaged23/MemTrellis#-evaluation">Evaluation</a> · <a href="https://hub.docker.com/r/bmaged23/memtrellis">Docker Hub</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/bmaged23/distill-vs-finetune"><img src="assets/projects/distill-vs-finetune.jpg" width="100%" alt="Distill vs Fine-tune: fine-tuning beats distillation on the voice-command test set"></a>
-<h3><a href="https://github.com/bmaged23/distill-vs-finetune">Distill vs Fine-tune</a></h3>
-<p>Does a small model learn more from human labels, from a big teacher model (distillation), or from both? Three experiments on text, images and speech.</p>
-<p>🗣️ EN/AR voice commands, Qwen3.5-9B → 0.8B: fine-tuning wins, <b>77.4%</b> vs 69.6% intent<br>🖼️ CIFAR-10: 70/30 hybrid <b>93.51%</b>, tied with distillation<br>🎙️ AMI meetings, Whisper medium → tiny: fine-tuning best, <b>15.32%</b> WER</p>
-<p><code>Transformers</code> <code>LoRA</code> <code>vLLM</code> <code>Whisper</code> <code>Qwen3.5</code></p>
-<p>🔗 <a href="https://github.com/bmaged23/distill-vs-finetune#readme">Results</a> · <a href="https://huggingface.co/bola23/Qwen3.5-0.8B-LoRA-Voice-Commands-EN-AR">Model on Hugging Face</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://github.com/bmaged23/linguabridge-en-de-sts"><img src="assets/projects/linguabridge.jpg" width="100%" alt="LinguaBridge: a bilingual voice conversation in the app"></a>
 <h3><a href="https://github.com/bmaged23/linguabridge-en-de-sts">LinguaBridge</a></h3>
 <p>Real-time English ⇄ German speech-to-speech: translate, talk or learn together, with interruptions and persistent memory. Speech runs on a local GPU; the LLM streams from Ollama Cloud.</p>
@@ -76,6 +58,24 @@ Each one has tests, CI and a written evaluation with its raw results.
 <p>🎯 dots.mocr: <b>91.67%</b> visual-region recall<br>📊 <b>80.96%</b> table row/value matching<br>💻 quantized default runs on a 6 GB GTX 1660 Ti</p>
 <p><code>PaddleOCR</code> <code>dots.mocr</code> <code>Unlimited-OCR 2</code> <code>Gemma</code> <code>Docker</code></p>
 <p>🔗 <a href="https://bmaged23.github.io/multimodal-document-parser/">Interactive demo</a> · <a href="https://bmaged23.github.io/multimodal-document-parser/evaluation/">Evaluation</a> · <a href="https://hub.docker.com/r/bmaged23/multimodal-document-parser">Docker Hub</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/bmaged23/MemTrellis"><img src="assets/projects/memtrellis.jpg" width="100%" alt="MemTrellis: how messages are written to memory and read back for an agent"></a>
+<h3><a href="https://github.com/bmaged23/MemTrellis">MemTrellis</a></h3>
+<p>A long- and short-term memory layer for AI agents: messages, facts, summaries and exact recall on an append-only, hash-chained ledger. Python library and Docker service (alpha).</p>
+<p>🔎 <b>92.1%</b> of LongMemEval-S questions find all their sessions in the top 5<br>📈 evidence selection <b>65.1% → 84.9%</b><br>✅ <b>39/44</b> answers correct from original messages<br>📏 own scorer, not an official benchmark score</p>
+<p><code>Python</code> <code>SQLite</code> <code>PostgreSQL</code> <code>BM25 + embeddings</code> <code>Docker</code></p>
+<p>🔗 <a href="https://github.com/bmaged23/MemTrellis#-evaluation">Evaluation</a> · <a href="https://hub.docker.com/r/bmaged23/memtrellis">Docker Hub</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bmaged23/distill-vs-finetune"><img src="assets/projects/distill-vs-finetune.jpg" width="100%" alt="Distill vs Fine-tune: fine-tuning beats distillation on the voice-command test set"></a>
+<h3><a href="https://github.com/bmaged23/distill-vs-finetune">Distill vs Fine-tune</a></h3>
+<p>Does a small model learn more from human labels, from a big teacher model (distillation), or from both? Three experiments on text, images and speech.</p>
+<p>🗣️ EN/AR voice commands, Qwen3.5-9B → 0.8B: fine-tuning wins, <b>77.4%</b> vs 69.6% intent<br>🖼️ CIFAR-10: 70/30 hybrid <b>93.51%</b>, tied with distillation<br>🎙️ AMI meetings, Whisper medium → tiny: fine-tuning best, <b>15.32%</b> WER</p>
+<p><code>Transformers</code> <code>LoRA</code> <code>vLLM</code> <code>Whisper</code> <code>Qwen3.5</code></p>
+<p>🔗 <a href="https://github.com/bmaged23/distill-vs-finetune#readme">Results</a> · <a href="https://huggingface.co/bola23/Qwen3.5-0.8B-LoRA-Voice-Commands-EN-AR">Model on Hugging Face</a></p>
 </td>
 </tr>
 </table>
