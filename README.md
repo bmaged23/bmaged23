@@ -87,9 +87,9 @@ Each one has tests, CI and a written evaluation with its raw results.
 | 🤖 [Fitness Multi-Agent RAG](https://github.com/bmaged23/Fitness_multiagent_RAG) · [demo](https://bmaged23.github.io/Fitness_multiagent_RAG/demo.html) | Three cooperating agents plan grounded workouts and nutrition, with voice in and out | **99%** faithfulness, **82%** recall@5 on a 100-question set |
 | 🤖 [MarketDeepAgent](https://github.com/bmaged23/MarketDeepAgent) | Grocery marketplace with a DeepAgents shopping assistant, hybrid search and confirmed orders | **100/100** agent and journey checks in the released image |
 | 🎙️ [Voca](https://github.com/bmaged23/voice-conversation) · [demo](https://bmaged23.github.io/voice-conversation/demo.html) | English voice assistant with streaming replies and interruptions | **6.60%** WER on 40 human recordings |
-| 👁️ [Face Recognition & Attendance](https://github.com/bmaged23/face-recognition-attendance) | GPU face recognition with AdaFace, a persistent gallery and a REST API | **113.5 ms** median probe latency in the released image |
-| 👁️ [Multi-Person Attention Tracking](https://github.com/bmaged23/multi-person-attention-tracking) | Tracks where several people are looking, with YOLO and MediaPipe | **69.6 ms** median detection on GPU |
-| 👁️ [Active-Speaker Detection](https://github.com/bmaged23/train-rnn-asd) | Finds who is speaking from face video: BiLSTM, CNN+LSTM and a VLM | **92.90%** accuracy, **93.22%** F1 |
+| 📷 [Face Recognition & Attendance](https://github.com/bmaged23/face-recognition-attendance) | GPU face recognition with AdaFace, a persistent gallery and a REST API | **113.5 ms** median probe latency in the released image |
+| 📷 [Multi-Person Attention Tracking](https://github.com/bmaged23/multi-person-attention-tracking) | Tracks where several people are looking, with YOLO and MediaPipe | **69.6 ms** median detection on GPU |
+| 📷 [Active-Speaker Detection](https://github.com/bmaged23/train-rnn-asd) | Finds who is speaking from face video: BiLSTM, CNN+LSTM and a VLM | **92.90%** accuracy, **93.22%** F1 |
 | 📈 [RetailMind](https://github.com/bmaged23/retailmind-ai-forecasting) | Demand forecasts and reorder suggestions with fine-tuned Timestral 209M | best of **15** model variants on **4,366** products |
 | 📊 [RainScope ML](https://github.com/bmaged23/rainscope-ml) | Rain prediction: TabM and TabICLv2 against classical baselines | ROC-AUC **0.893** (TabM) |
 
